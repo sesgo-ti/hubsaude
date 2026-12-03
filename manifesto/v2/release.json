@@ -1,0 +1,43 @@
+{
+  "validador": {
+    "url": "https://github.com/sesgo-ti/hubsaude/releases/download/hubsaude-validador-ui-v0.1.47/hubsaude-validador-ui-0.1.47-exec.jar",
+    "version": "0.1.47",
+    "tag": "hubsaude-validador-ui-v0.1.47",
+    "sha256": "c4b7cabb997e8742815506a3dd2806dacd1c4d2b6b8d66335aa60a16271c7610"
+  },
+  "simulador": {
+    "url": "https://github.com/sesgo-ti/hubsaude/releases/download/hubsaude-simulador-v0.1.44/hubsaude-simulador-0.1.44.jar",
+    "version": "0.1.44",
+    "tag": "hubsaude-simulador-v0.1.44",
+    "sha256": "eaa27276231f9eebc09bda29ce33f992a8404b99fdbeaeb70acd39541639b381"
+  },
+  "jre": {
+    "windows_x64": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_x64_windows_hotspot_21.0.13.1_2.zip",
+    "windows_arm64": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.12.1%2B1/OpenJDK21U-jre_aarch64_windows_hotspot_21.0.12.1_1.zip",
+    "linux_x64": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_x64_linux_hotspot_21.0.13.1_2.tar.gz",
+    "linux_arm64": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_aarch64_linux_hotspot_21.0.13.1_2.tar.gz",
+    "mac_x64": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_x64_mac_hotspot_21.0.13.1_2.tar.gz",
+    "mac_arm64": "https://github.com/adoptium/temurin21-binaries/releases/download/jdk-21.0.13.1%2B2/OpenJDK21U-jre_aarch64_mac_hotspot_21.0.13.1_2.tar.gz"
+  },
+  "server": {
+    "url": "https://github.com/sesgo-ti/hubsaude/releases/download/hubsaude-fhir-server-v8.10.0/hubsaude-fhir-server-8.10.0.war",
+    "version": "8.10.0",
+    "tag": "hubsaude-fhir-server-v8.10.0",
+    "sha256": "af304b34d917f2659a454fe57e9df475b6c3cde17990a055b2d96cd52073f75f"
+  },
+  "jre_sha256": {
+    "linux_x64": "18f44fab9065217f3ba61d0eef8a7b5f3c3713aa7293001b0d4ac10ede3850f0",
+    "linux_arm64": "52bc58323d9266538a6361a3cf8365fc1186dd9510d7f33f623681c4aabb7e72",
+    "mac_x64": "10cee6ba4cd83fd4613a3f0bb3ef9dddd68c68d5f3ccfcc7e456707c9e1eafe0",
+    "mac_arm64": "848feb1906c7de79de4f8391636042193fbd46eff86e26299506c4656f62c260",
+    "windows_x64": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
+    "windows_arm64": "e82cc17e0bf89a25b0b0ed106d072f2ea420587d0a6870534b71b1dce3ae28c3"
+  },
+  "serial": 1796300223,
+  "safira": {
+    "url": "https://github.com/sesgo-ti/hubsaude/releases/download/hubsaude-safira-v0.2.1/hubsaude-safira-0.2.1.jar",
+    "version": "0.2.1",
+    "tag": "hubsaude-safira-v0.2.1",
+    "sha256": "460ecd2e25e143f1e3746cbba2efe7c8008ed9ee5b68eb25dc681a10cfe8f2d9"
+  }
+}
