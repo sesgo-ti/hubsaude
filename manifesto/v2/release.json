@@ -33,11 +33,11 @@
     "windows_x64": "e15ee1e54a5a3b38027a09cedfa87bc3348d7dd3ce50866dd3d9671d7fffc6c1",
     "windows_arm64": "e82cc17e0bf89a25b0b0ed106d072f2ea420587d0a6870534b71b1dce3ae28c3"
   },
-  "serial": 1796300223,
+  "serial": 1796922675,
   "safira": {
-    "url": "https://github.com/sesgo-ti/hubsaude/releases/download/hubsaude-safira-v0.2.1/hubsaude-safira-0.2.1.jar",
-    "version": "0.2.1",
-    "tag": "hubsaude-safira-v0.2.1",
-    "sha256": "460ecd2e25e143f1e3746cbba2efe7c8008ed9ee5b68eb25dc681a10cfe8f2d9"
+    "url": "https://github.com/sesgo-ti/hubsaude/releases/download/hubsaude-safira-v0.2.2/hubsaude-safira-0.2.2.jar",
+    "version": "0.2.2",
+    "tag": "hubsaude-safira-v0.2.2",
+    "sha256": "683c4530aa9ea5ca7ba173bb989ad05df21917557332211bac95cfc8530b237f"
   }
 }
